@@ -17,3 +17,4 @@
 4. [[P4-sintaxis-predicados.pdf]]
 5. [[P5-semantica-predicados.pdf]]
 6. [[P6-deducnat-predicados.pdf]]
+7. [[P7-hoare.pdf]]
