@@ -9,7 +9,7 @@
 5. [[U5-semantica-predicados.pdf]]
 6. [[U6-deducnat-predicados.pdf]]
 7. [[U6.5-expr-logica-pred.pdf]]
-8. [[P7-hoare.pdf]]
+8. [[U7-hoare.pdf]]
 
 # Prácticas
 
