@@ -14,5 +14,6 @@ export default [
 	{trigger: "univ", replacement: "\\left| \\mathcal{M} \\right|", options: "mA"},
 	{trigger: "FF", replacement: "\\mathcal{F}", options: "mA"},
 	{trigger: "fp", replacement: "(\\mathcal{F},\\mathcal{P})", options: "mA"},
+	{trigger: "hoare", replacement: "\\left( \\! \\left| ${0:\\psi} \\right| \\! \\right) ${1:\\mathbb{P}} \\left( \\! \\left| ${2:\\psi} \\right| \\! \\right) $3", options: "mA"},
 ]
 
