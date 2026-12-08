@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796761637.79514 "ej9.tex" "ej9.pdf" "ej9" 1796761637.97076 2
+["pdflatex"] 1796762248.26828 "ej9.tex" "ej9.pdf" "ej9" 1796762248.45978 0
   "/etc/texmf/web2c/texmf.cnf" 1709147994.67667 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -59,8 +59,8 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796759142.18072 165012 f177baa1c39a3ebd62c3096a43521a0d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1796759172 6852738 ceba52f260e83e4bfc8dcf3249d637ee ""
-  "ej9.aux" 1796761637.94831 194 72658fb03bfd53fc103956ba2036b889 "pdflatex"
-  "ej9.tex" 1796761637.3003 846 8850f1c1286f5b5790c745248e06c9ed ""
+  "ej9.aux" 1796762248.43822 194 72658fb03bfd53fc103956ba2036b889 "pdflatex"
+  "ej9.tex" 1796762248.15622 847 95ef29b7898a5764ad7b9ca47c34541d ""
   (generated)
   "ej9.aux"
   "ej9.log"
