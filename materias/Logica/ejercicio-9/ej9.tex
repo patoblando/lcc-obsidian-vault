@@ -5,6 +5,7 @@
 \usepackage{stmaryrd}   % para los paréntesis de las tripletas
 \usepackage{mathpartir} % para árboles de prueba
 \usepackage[margin=2.5cm]{geometry}
+\usepackage{bussproofs}
 
 \title{Ejercicio 9 - Práctica 7: Lógica de Hoare}
 \author{Agustín Tomás Blando}
@@ -15,6 +16,7 @@
 
 \section*{Ejercicio 9}
 
+\subsection*{Enunciado}
 Demuestre qué $\vdash_{PAR} \left( \! \left| \neg(y=-1) \right| \! \right) \text{Div}\left( \! \left| (x=d\cdot x+r)\land(r<y)\right| \! \right)$ donde $Div$ es el siguiente programa que calcula el conciente y el resto de dividir $x$ entre $y$:
 \begin{verbatim}
 	r = x;
@@ -27,6 +29,39 @@ Demuestre qué $\vdash_{PAR} \left( \! \left| \neg(y=-1) \right| \! \right) \tex
 \end{verbatim}
 
 
+\subsection*{Demostración}
 
+\begin{prooftree}
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$\lnot (y = 0) \vdash ((\lnot (y = 0)) \land (x = x)) \land (0 = 0) $}
+\RightLabel{\scriptsize $ASGN$}
+\AxiomC{$\vdash \{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\} \; r := x \; \{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)\}$}
+\RightLabel{\scriptsize $ASGN$}
+\AxiomC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)\} \; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+\RightLabel{\scriptsize $SEQ$}
+\BinaryInfC{$\vdash \{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\} \; r := x ; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+\RightLabel{\scriptsize $CONS*$}
+\BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+\RightLabel{\scriptsize $?$}
+\AxiomC{$((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash x = d * y + r $}
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$(x = d * y + r) \land (r \geq y) \vdash x = (d + 1) * y + (r - y) $}
+\RightLabel{\scriptsize $ASGN$}
+\AxiomC{$\vdash \{x = (d + 1) * y + (r - y)\} \; r := r - y \; \{x = (d + 1) * y + r\}$}
+\RightLabel{\scriptsize $CONS*$}
+\BinaryInfC{$\vdash \{(x = d * y + r) \land (r \geq y)\} \; r := r - y \; \{x = (d + 1) * y + r\}$}
+\RightLabel{\scriptsize $ASGN$}
+\AxiomC{$\vdash \{x = (d + 1) * y + r\} \; d := d + 1 \; \{x = d * y + r\}$}
+\RightLabel{\scriptsize $SEQ$}
+\BinaryInfC{$\vdash \{(x = d * y + r) \land (r \geq y)\} \; r := r - y ; d := d + 1 \; \{x = d * y + r\}$}
+\RightLabel{\scriptsize $LOOP$}
+\UnaryInfC{$\vdash \{x = d * y + r\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (\lnot (r \geq y))\}$}
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y) $}
+\RightLabel{\scriptsize $CONS$}
+\TrinaryInfC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
+\RightLabel{\scriptsize $SEQ$}
+\BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
+\end{prooftree}
 
 \end{document}
