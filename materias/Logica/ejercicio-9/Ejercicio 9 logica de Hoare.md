@@ -1,4 +1,4 @@
-Ejercicio del apunte:
+Ejercicio\ 9\ logica\ de\ Hoare.mdEjercicio del apunte:
 
 $$
 \dfrac{

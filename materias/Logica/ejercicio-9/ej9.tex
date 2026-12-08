@@ -15,13 +15,18 @@
 
 \section*{Ejercicio 9}
 
-Demuestre qué $\left( \! \left| \neg(y=0) \right| \! \right) \text{Div}\left( \! \left| (x=d\cdot x+r)\land(r<y)\right| \! \right)$
+Demuestre qué $\vdash_{PAR} \left( \! \left| \neg(y=-1) \right| \! \right) \text{Div}\left( \! \left| (x=d\cdot x+r)\land(r<y)\right| \! \right)$ donde $Div$ es el siguiente programa que calcula el conciente y el resto de dividir $x$ entre $y$:
+\begin{verbatim}
+	r = x;
+	d = 0;
 
-Texto normal va así. Las fórmulas van entre signos de pesos: $x = d \cdot y + r$.
-Para una fórmula en su propia línea:
+	while (r >= y){
+		r = r - y;
+		d = d + 1;
+	}
+\end{verbatim}
 
-\begin{equation*}
-\left( \! \left| \neg(y=0) \right| \! \right) \text{Div}\left( \! \left| (x=d\cdot x+r)\land(r<y)\right| \! \right)
-\end{equation*}
+
+
 
 \end{document}
