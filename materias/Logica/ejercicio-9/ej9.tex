@@ -1,10 +1,15 @@
 \documentclass[11pt,a4paper]{article}
 
+% Source - https://tex.stackexchange.com/a/354
+% Posted by rcs, modified by community. See post 'Timeline' for change history
+% Retrieved 2026-12-08, License - CC BY-SA 4.0
+
+\usepackage{pdflscape}
 \usepackage[spanish]{babel}
 \usepackage{amsmath,amssymb}
 \usepackage{stmaryrd}   % para los paréntesis de las tripletas
 \usepackage{mathpartir} % para árboles de prueba
-\usepackage[margin=1.2cm]{geometry}
+\usepackage[margin=2.5cm]{geometry}
 \usepackage{bussproofs}
 
 \title{Ejercicio 9 - Práctica 7: Lógica de Hoare}
@@ -29,87 +34,44 @@ Demuestre que $\vdash_{PAR} \left( \! \left| \neg(y=0) \right| \! \right) \text{
 \end{verbatim}
 
 
+\newpage
 
 \subsection*{Demostración}
-Sea $C \equiv (r := r-y \,;\, d := d+1)$. El árbol se presenta en partes.
- 
-\medskip\noindent\textbf{Árbol principal}
-{\footnotesize
-\begin{prooftree}
-\AxiomC{$\Pi_1$}
-\AxiomC{$\Pi_2$}
-\RightLabel{\scriptsize $SEQ$}
-\BinaryInfC{$\vdash \{\lnot(y=0)\}\; r := x ; d := 0 ; \mathsf{while}\;(r \geq y)\;\mathsf{do}\;C \;\{(x = d*y+r) \land (r<y)\}$}
-\end{prooftree}
-}
- 
-\noindent\textbf{$\Pi_0$ y $\Pi_1$: inicialización}
-{\footnotesize
-\begin{prooftree}
-\AxiomC{}
-\RightLabel{\scriptsize $ASGN$}
-\UnaryInfC{$\vdash \{(\lnot(y=0) \land x=x) \land 0=0\}\; r := x \;\{(\lnot(y=0) \land r=x) \land 0=0\}$}
-\AxiomC{}
-\RightLabel{\scriptsize $ASGN$}
-\UnaryInfC{$\vdash \{(\lnot(y=0) \land r=x) \land 0=0\}\; d := 0 \;\{(\lnot(y=0) \land r=x) \land d=0\}$}
-\RightLabel{\scriptsize $SEQ$}
-\BinaryInfC{$\vdash \{(\lnot(y=0) \land x=x) \land 0=0\}\; r := x ; d := 0 \;\{(\lnot(y=0) \land r=x) \land d=0\}$}
-\end{prooftree}
-}
-Llamamos $\Pi_0$ a esta conclusión.
-{\footnotesize
-\begin{prooftree}
-\AxiomC{}
-\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$\lnot(y=0) \vdash (\lnot(y=0) \land x=x) \land 0=0$}
-\AxiomC{$\Pi_0$}
-\RightLabel{\scriptsize $CONS*$}
-\BinaryInfC{$\vdash \{\lnot(y=0)\}\; r := x ; d := 0 \;\{(\lnot(y=0) \land r=x) \land d=0\}$}
-\end{prooftree}
-}
-Llamamos $\Pi_1$ a esta conclusión.
- 
-\medskip\noindent\textbf{$\Pi_4$ y $\Pi_3$: cuerpo del ciclo}
-{\footnotesize
-\begin{prooftree}
-\AxiomC{}
-\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(x = d*y+r) \land (r \geq y) \vdash x = (d+1)*y+(r-y)$}
-\AxiomC{}
-\RightLabel{\scriptsize $ASGN$}
-\UnaryInfC{$\vdash \{x = (d+1)*y+(r-y)\}\; r := r-y \;\{x = (d+1)*y+r\}$}
-\RightLabel{\scriptsize $CONS*$}
-\BinaryInfC{$\vdash \{(x = d*y+r) \land (r \geq y)\}\; r := r-y \;\{x = (d+1)*y+r\}$}
-\end{prooftree}
-}
-Llamamos $\Pi_4$ a esta conclusión.
-{\footnotesize
-\begin{prooftree}
-\AxiomC{$\Pi_4$}
-\AxiomC{}
-\RightLabel{\scriptsize $ASGN$}
-\UnaryInfC{$\vdash \{x = (d+1)*y+r\}\; d := d+1 \;\{x = d*y+r\}$}
-\RightLabel{\scriptsize $SEQ$}
-\BinaryInfC{$\vdash \{(x = d*y+r) \land (r \geq y)\}\; C \;\{x = d*y+r\}$}
-\end{prooftree}
-}
-Llamamos $\Pi_3$ a esta conclusión.
- 
-\noindent\textbf{$\Pi_2$: ciclo}
-{\footnotesize
-\begin{prooftree}
-\AxiomC{}
-\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(\lnot(y=0) \land r=x) \land d=0 \vdash x = d*y+r$}
-\AxiomC{$\Pi_3$}
-\RightLabel{\scriptsize $LOOP$}
-\UnaryInfC{$\vdash \{x = d*y+r\}\; \mathsf{while}\;(r \geq y)\;\mathsf{do}\;C \;\{(x=d*y+r) \land \lnot(r \geq y)\}$}
-\AxiomC{}
-\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(x=d*y+r) \land \lnot(r \geq y) \vdash (x = d*y+r) \land (r<y)$}
-\RightLabel{\scriptsize $CONS$}
-\TrinaryInfC{$\vdash \{(\lnot(y=0) \land r=x) \land d=0\}\; \mathsf{while}\;(r \geq y)\;\mathsf{do}\;C \;\{(x = d*y+r) \land (r<y)\}$}
-\end{prooftree}
-}
+
+\begin{landscape}
+	\begin{prooftree}
+	\AxiomC{}\RightLabel{\scriptsize $Z3$}
+	\UnaryInfC{$\lnot (y = 0) \vdash ((\lnot (y = 0)) \land (x = x)) \land (0 = 0) $}
+	\RightLabel{\scriptsize $ASGN$}
+	\AxiomC{$\vdash \{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\} \; r := x \; \{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)\}$}
+	\RightLabel{\scriptsize $ASGN$}
+	\AxiomC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)\} \; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+	\RightLabel{\scriptsize $SEQ$}
+	\BinaryInfC{$\vdash \{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\} \; r := x ; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+	\RightLabel{\scriptsize $CONS*$}
+	\BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+	\RightLabel{\scriptsize $?$}
+	\AxiomC{$((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash x = d * y + r $}
+	\AxiomC{}\RightLabel{\scriptsize $Z3$}
+	\UnaryInfC{$(x = d * y + r) \land (r \geq y) \vdash x = (d + 1) * y + (r - y) $}
+	\RightLabel{\scriptsize $ASGN$}
+	\AxiomC{$\vdash \{x = (d + 1) * y + (r - y)\} \; r := r - y \; \{x = (d + 1) * y + r\}$}
+	\RightLabel{\scriptsize $CONS*$}
+	\BinaryInfC{$\vdash \{(x = d * y + r) \land (r \geq y)\} \; r := r - y \; \{x = (d + 1) * y + r\}$}
+	\RightLabel{\scriptsize $ASGN$}
+	\AxiomC{$\vdash \{x = (d + 1) * y + r\} \; d := d + 1 \; \{x = d * y + r\}$}
+	\RightLabel{\scriptsize $SEQ$}
+	\BinaryInfC{$\vdash \{(x = d * y + r) \land (r \geq y)\} \; r := r - y ; d := d + 1 \; \{x = d * y + r\}$}
+	\RightLabel{\scriptsize $LOOP$}
+	\UnaryInfC{$\vdash \{x = d * y + r\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (\lnot (r \geq y))\}$}
+	\AxiomC{}\RightLabel{\scriptsize $Z3$}
+	\UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y) $}
+	\RightLabel{\scriptsize $CONS$}
+	\TrinaryInfC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
+	\RightLabel{\scriptsize $SEQ$}
+	\BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
+	\end{prooftree}
+\end{landscape}
+
 
 \end{document}
