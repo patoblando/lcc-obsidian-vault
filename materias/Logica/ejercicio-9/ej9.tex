@@ -5,7 +5,7 @@
 \usepackage{amsmath,amssymb}
 \usepackage{stmaryrd}   % para los paréntesis de las tripletas
 \usepackage{mathpartir} % para árboles de prueba
-\usepackage[margin=2.5cm]{geometry}
+\usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{bussproofs}
 \usepackage{adjustbox}
 \newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
@@ -14,7 +14,7 @@
 \author{Agustín Tomás Blando}
 \date{Martes 15 de diciembre de 2026}
 
-\newcommand{\EscalaArbol}{1.24}
+\newcommand{\EscalaArbol}{1.01}
 \begin{document}
 \maketitle
 
@@ -35,21 +35,7 @@ Demuestre que $\vdash_{PAR} \left( \! \left| \neg(y=0) \right| \! \right) \text{
 
 \newpage
 
-\setlength{\paperwidth}{29.7cm}
-\setlength{\paperheight}{21cm}
-\pdfpagewidth=\paperwidth
-\pdfpageheight=\paperheight
 \newgeometry{margin=1cm}
-\setlength{\textwidth}{27.7cm}
-\setlength{\textheight}{18cm}
-\setlength{\hsize}{\textwidth}
-\setlength{\linewidth}{\textwidth}
-\setlength{\columnwidth}{\textwidth}
-\setlength{\vsize}{\textheight}
-\makeatletter
-\setlength{\@colroom}{\textheight}
-\setlength{\@colht}{\textheight}
-\makeatother
 \pagestyle{empty}
 \subsection*{Demostración}
 \vfill

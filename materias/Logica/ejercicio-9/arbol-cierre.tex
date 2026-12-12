@@ -14,10 +14,17 @@
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
 \UnaryInfC{$((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash x = d * y + r$}
 \AxiomC{$\Lambda$}
-\AxiomC{}\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y)$}
+\AxiomC{$\Delta$}
 \RightLabel{\scriptsize $CONS$}
 \TrinaryInfC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\DisplayProof}
+\end{center}
+\vfill
+\noindent\scalebox{\EscalaArbol}{$\Delta$:}\par
+\begin{center}
+\scalebox{\EscalaArbol}{%
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y)$}
 \DisplayProof}
 \end{center}
 
