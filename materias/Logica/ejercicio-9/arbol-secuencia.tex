@@ -1,16 +1,19 @@
-%! TeX root = arbol-secuencia.tex
-\documentclass[11pt,border=1cm]{standalone}
+% TeX root = arbol-secuencia.tex
+\documentclass[11pt,border=1cm,varwidth=40cm]{standalone}
 \usepackage{amsmath,amssymb}
 \usepackage{bussproofs}
-\newcommand{\HoareTriple}[3]{\begin{gathered}\vdash \{#1\}\\[-2pt]#2\\[-2pt]\{#3\}\end{gathered}}
+\usepackage{adjustbox}
+\newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
 
 \begin{document}
 
-\centering
-\AxiomC{$\HoareTriple{\lnot (y = 0)}{r := x ; d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
-\AxiomC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\begin{center}
+\adjustbox{max width=\linewidth}{%
+\AxiomC{$(2)\quad\HoareTriple{\lnot (y = 0)}{r := x ; d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
+\AxiomC{$(5)\quad\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
 \RightLabel{\scriptsize $SEQ$}
 \BinaryInfC{$\HoareTriple{\lnot (y = 0)}{r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
-\DisplayProof
+\DisplayProof}
+\end{center}
 
 \end{document}

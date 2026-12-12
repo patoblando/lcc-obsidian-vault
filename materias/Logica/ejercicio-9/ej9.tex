@@ -7,7 +7,8 @@
 \usepackage{mathpartir} % para árboles de prueba
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{bussproofs}
-\newcommand{\HoareTriple}[3]{\begin{gathered}\vdash \{#1\}\\[-2pt]#2\\[-2pt]\{#3\}\end{gathered}}
+\usepackage{adjustbox}
+\newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
 
 \title{Ejercicio 9 - Práctica 7: Lógica de Hoare}
 \author{Agustín Tomás Blando}
@@ -37,9 +38,9 @@ Demuestre que $\vdash_{PAR} \left( \! \left| \neg(y=0) \right| \! \right) \text{
 \setlength{\paperheight}{21cm}
 \pdfpagewidth=\paperwidth
 \pdfpageheight=\paperheight
-\newgeometry{margin=2.5cm}
-\setlength{\textwidth}{24.7cm}
-\setlength{\textheight}{16cm}
+\newgeometry{margin=1cm}
+\setlength{\textwidth}{27.7cm}
+\setlength{\textheight}{18cm}
 \setlength{\hsize}{\textwidth}
 \setlength{\linewidth}{\textwidth}
 \setlength{\columnwidth}{\textwidth}
@@ -51,22 +52,19 @@ Demuestre que $\vdash_{PAR} \left( \! \left| \neg(y=0) \right| \! \right) \text{
 \pagestyle{empty}
 \subsection*{Demostración}
 \vfill
-\includestandalone[width=0.96\linewidth]{arbol}
+\input{arbol}
 \vfill
 \begin{center}\thepage\end{center}
 \newpage
 \vfill
-\includestandalone[width=0.96\linewidth]{arbol-bucle}
+\input{arbol-bucle}
 \vfill
 \begin{center}\thepage\end{center}
 \newpage
 \vfill
-\includestandalone[width=0.96\linewidth]{arbol-cierre}
-\vfill
-\begin{center}\thepage\end{center}
-\newpage
-\vfill
-\includestandalone[width=0.96\linewidth]{arbol-secuencia}
+\input{arbol-cierre}
+\vspace{1.5cm}
+\input{arbol-secuencia}
 \vfill
 \begin{center}\thepage\end{center}
 \end{document}

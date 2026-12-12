@@ -1,18 +1,22 @@
-%! TeX root = arbol-cierre.tex
-\documentclass[11pt,border=1cm]{standalone}
+% TeX root = arbol-cierre.tex
+\documentclass[11pt,border=1cm,varwidth=40cm]{standalone}
 \usepackage{amsmath,amssymb}
 \usepackage{bussproofs}
-\newcommand{\HoareTriple}[3]{\begin{gathered}\vdash \{#1\}\\[-2pt]#2\\[-2pt]\{#3\}\end{gathered}}
+\usepackage{adjustbox}
+\newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
 
 \begin{document}
 
-\centering
-\AxiomC{$\begin{gathered}((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash\\x = d * y + r\end{gathered}$}
-\AxiomC{$\HoareTriple{x = d * y + r}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (\lnot (r \geq y))}$}
+\begin{center}
+\adjustbox{max width=\linewidth}{%
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$\begin{gathered}(x = d * y + r) \land (\lnot (r \geq y)) \vdash\\(x = d * y + r) \land (r < y)\end{gathered}$}
+\UnaryInfC{$((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash x = d * y + r$}
+\AxiomC{$(4)\quad\HoareTriple{x = d * y + r}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (\lnot (r \geq y))}$}
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y)$}
 \RightLabel{\scriptsize $CONS$}
-\TrinaryInfC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
-\DisplayProof
+\TrinaryInfC{$(5)\quad\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\DisplayProof}
+\end{center}
 
 \end{document}

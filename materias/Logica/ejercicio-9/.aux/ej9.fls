@@ -170,6 +170,7 @@ INPUT /var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map
 INPUT ./arbol.tex
 INPUT ./arbol.tex
 INPUT ./arbol.tex
+INPUT ./arbol.tex
 INPUT arbol.tex
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam5.tfm
@@ -178,11 +179,14 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/stmaryrd/stmary5.tfm
 INPUT ./arbol-bucle.tex
 INPUT ./arbol-bucle.tex
 INPUT ./arbol-bucle.tex
+INPUT ./arbol-bucle.tex
 INPUT arbol-bucle.tex
 INPUT ./arbol-cierre.tex
 INPUT ./arbol-cierre.tex
 INPUT ./arbol-cierre.tex
+INPUT ./arbol-cierre.tex
 INPUT arbol-cierre.tex
+INPUT ./arbol-secuencia.tex
 INPUT ./arbol-secuencia.tex
 INPUT ./arbol-secuencia.tex
 INPUT ./arbol-secuencia.tex
