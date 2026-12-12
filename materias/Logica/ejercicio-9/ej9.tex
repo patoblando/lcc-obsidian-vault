@@ -1,7 +1,6 @@
 \documentclass[11pt,a4paper]{article}
 
 \usepackage{standalone}
-\usepackage{pdflscape}
 \usepackage[spanish]{babel}
 \usepackage{amsmath,amssymb}
 \usepackage{stmaryrd}   % para los paréntesis de las tripletas
@@ -34,22 +33,40 @@ Demuestre que $\vdash_{PAR} \left( \! \left| \neg(y=0) \right| \! \right) \text{
 
 \newpage
 
-\begin{landscape}
+\setlength{\paperwidth}{29.7cm}
+\setlength{\paperheight}{21cm}
+\pdfpagewidth=\paperwidth
+\pdfpageheight=\paperheight
+\newgeometry{margin=2.5cm}
+\setlength{\textwidth}{24.7cm}
+\setlength{\textheight}{16cm}
+\setlength{\hsize}{\textwidth}
+\setlength{\linewidth}{\textwidth}
+\setlength{\columnwidth}{\textwidth}
+\setlength{\vsize}{\textheight}
+\makeatletter
+\setlength{\@colroom}{\textheight}
+\setlength{\@colht}{\textheight}
+\makeatother
+\pagestyle{empty}
 \subsection*{Demostración}
 \vfill
 \includestandalone[width=0.96\linewidth]{arbol}
 \vfill
+\begin{center}\thepage\end{center}
 \newpage
 \vfill
 \includestandalone[width=0.96\linewidth]{arbol-bucle}
 \vfill
+\begin{center}\thepage\end{center}
 \newpage
 \vfill
 \includestandalone[width=0.96\linewidth]{arbol-cierre}
 \vfill
+\begin{center}\thepage\end{center}
 \newpage
 \vfill
 \includestandalone[width=0.96\linewidth]{arbol-secuencia}
 \vfill
-\end{landscape}
+\begin{center}\thepage\end{center}
 \end{document}

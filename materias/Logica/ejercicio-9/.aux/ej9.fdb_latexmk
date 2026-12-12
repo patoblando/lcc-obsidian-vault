@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797091596.10238 "ej9.tex" "ej9.pdf" "ej9" 1797091596.67207 0
-  ".aux/ej9.aux" 1797091596.58752 460 e2d6e55e2359eac3ebae398cdc5b21cc "pdflatex"
+["pdflatex"] 1797091996.93026 "ej9.tex" "ej9.pdf" "ej9" 1797091997.53422 0
+  ".aux/ej9.aux" 1797091997.42817 460 e2d6e55e2359eac3ebae398cdc5b21cc "pdflatex"
   "/etc/texmf/web2c/texmf.cnf" 1709147994.67667 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -82,7 +82,6 @@
   "/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty" 1654720880 18387 8f900a490197ebaf93c02ae9476d4b09 ""
   "/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty" 1654720880 8010 a8d949cbdbc5c983593827c9eec252e1 ""
   "/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty" 1654720880 2671 7e67d78d9b88c845599a85b2d41f2e39 ""
-  "/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty" 1654720880 1822 5e4f855a9ecb640f34881e4b457fa9aa ""
   "/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty" 1654720880 4023 293ea1c16429fc0c4cf605f4da1791a9 ""
   "/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty" 1666126449 2142 eae42205b97b7a3ad0e58db5fe99e3e6 ""
   "/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty" 1655478651 22555 6d8e155cfef6d82c3d5c742fea7c992e ""
@@ -90,8 +89,6 @@
   "/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def" 1704491087 30006 57b07afb710ee2f649c65cfbafda39c1 ""
   "/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg" 1279039959 678 4792914a8f45be57bb98413425e4c7af ""
   "/usr/share/texlive/texmf-dist/tex/latex/mathpartir/mathpartir.sty" 1456439960 14401 0712448ba80da5750b26552c69bbf0c8 ""
-  "/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty" 1667072951 6572 ea530fbbe537629fd97736d33babc07d ""
-  "/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty" 1667072951 2224 1230ab76aa62221ccbd90bca8c8c015e ""
   "/usr/share/texlive/texmf-dist/tex/latex/standalone/standalone.sty" 1665433651 34855 01a6d48b146a4c824944925004b07205 ""
   "/usr/share/texlive/texmf-dist/tex/latex/stmaryrd/Ustmry.fd" 1137110872 1766 216b0f832c406513647608b5bb9bb8ff ""
   "/usr/share/texlive/texmf-dist/tex/latex/stmaryrd/stmaryrd.sty" 1302307949 11080 aa7f81da60ce104f0dbb8b827dd14383 ""
@@ -107,7 +104,7 @@
   "arbol-cierre.tex" 1797091429.74183 871 b6d0e30c09b2d06430ab06a462e4a7e0 ""
   "arbol-secuencia.tex" 1797091438.35511 711 c6e2650a44120c650e74b233073b815e ""
   "arbol.tex" 1797091409.50314 1056 62db443922bb2d6f2262bbeac58a3d62 ""
-  "ej9.tex" 1797091595.19948 1341 7e25b1d73e1369643f09f083119fe6f1 ""
+  "ej9.tex" 1797091996.58418 1877 930ea4c76c1bbddc39894808ac0e1f31 ""
   (generated)
   ".aux/ej9.aux"
   ".aux/ej9.log"
