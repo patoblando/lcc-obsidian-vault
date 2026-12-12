@@ -1,0 +1,16 @@
+%! TeX root = arbol-secuencia.tex
+\documentclass[11pt,border=1cm]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{bussproofs}
+\newcommand{\HoareTriple}[3]{\begin{gathered}\vdash \{#1\}\\[-2pt]#2\\[-2pt]\{#3\}\end{gathered}}
+
+\begin{document}
+
+\centering
+\AxiomC{$\HoareTriple{\lnot (y = 0)}{r := x ; d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
+\AxiomC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\RightLabel{\scriptsize $SEQ$}
+\BinaryInfC{$\HoareTriple{\lnot (y = 0)}{r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\DisplayProof
+
+\end{document}

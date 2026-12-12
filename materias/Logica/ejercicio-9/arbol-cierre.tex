@@ -1,0 +1,18 @@
+%! TeX root = arbol-cierre.tex
+\documentclass[11pt,border=1cm]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{bussproofs}
+\newcommand{\HoareTriple}[3]{\begin{gathered}\vdash \{#1\}\\[-2pt]#2\\[-2pt]\{#3\}\end{gathered}}
+
+\begin{document}
+
+\centering
+\AxiomC{$\begin{gathered}((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash\\x = d * y + r\end{gathered}$}
+\AxiomC{$\HoareTriple{x = d * y + r}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (\lnot (r \geq y))}$}
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$\begin{gathered}(x = d * y + r) \land (\lnot (r \geq y)) \vdash\\(x = d * y + r) \land (r < y)\end{gathered}$}
+\RightLabel{\scriptsize $CONS$}
+\TrinaryInfC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\DisplayProof
+
+\end{document}

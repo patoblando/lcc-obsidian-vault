@@ -2,40 +2,21 @@
 \documentclass[11pt,border=1cm]{standalone}
 \usepackage{amsmath,amssymb}
 \usepackage{bussproofs}
+\newcommand{\HoareTriple}[3]{\begin{gathered}\vdash \{#1\}\\[-2pt]#2\\[-2pt]\{#3\}\end{gathered}}
 
 \begin{document}
 
 \centering
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$\lnot (y = 0) \vdash ((\lnot (y = 0)) \land (x = x)) \land (0 = 0) $}
+\UnaryInfC{$\begin{gathered}\lnot (y = 0) \vdash\\((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\end{gathered}$}
 \RightLabel{\scriptsize $ASGN$}
-\AxiomC{$\vdash \{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\} \; r := x \; \{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)\}$}
+\AxiomC{$\HoareTriple{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)}{r := x}{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)}$}
 \RightLabel{\scriptsize $ASGN$}
-\AxiomC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)\} \; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+\AxiomC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (0 = 0)}{d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
 \RightLabel{\scriptsize $SEQ$}
-\BinaryInfC{$\vdash \{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)\} \; r := x ; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
+\BinaryInfC{$\HoareTriple{((\lnot (y = 0)) \land (x = x)) \land (0 = 0)}{r := x ; d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
 \RightLabel{\scriptsize $CONS*$}
-\BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 \; \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\}$}
-\RightLabel{\scriptsize $?$}
-\AxiomC{$((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash x = d * y + r $}
-\AxiomC{}\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(x = d * y + r) \land (r \geq y) \vdash x = (d + 1) * y + (r - y) $}
-\RightLabel{\scriptsize $ASGN$}
-\AxiomC{$\vdash \{x = (d + 1) * y + (r - y)\} \; r := r - y \; \{x = (d + 1) * y + r\}$}
-\RightLabel{\scriptsize $CONS*$}
-\BinaryInfC{$\vdash \{(x = d * y + r) \land (r \geq y)\} \; r := r - y \; \{x = (d + 1) * y + r\}$}
-\RightLabel{\scriptsize $ASGN$}
-\AxiomC{$\vdash \{x = (d + 1) * y + r\} \; d := d + 1 \; \{x = d * y + r\}$}
-\RightLabel{\scriptsize $SEQ$}
-\BinaryInfC{$\vdash \{(x = d * y + r) \land (r \geq y)\} \; r := r - y ; d := d + 1 \; \{x = d * y + r\}$}
-\RightLabel{\scriptsize $LOOP$}
-\UnaryInfC{$\vdash \{x = d * y + r\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (\lnot (r \geq y))\}$}
-\AxiomC{}\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y) $}
-\RightLabel{\scriptsize $CONS$}
-\TrinaryInfC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
-\RightLabel{\scriptsize $SEQ$}
-\BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
+\BinaryInfC{$\HoareTriple{\lnot (y = 0)}{r := x ; d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
 \DisplayProof
 
 \end{document}
