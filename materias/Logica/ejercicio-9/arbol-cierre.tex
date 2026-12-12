@@ -2,20 +2,22 @@
 \documentclass[11pt,border=1cm,varwidth=40cm]{standalone}
 \usepackage{amsmath,amssymb}
 \usepackage{bussproofs}
-\usepackage{adjustbox}
+\usepackage{graphicx}
 \newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
+\providecommand{\EscalaArbol}{1}
 
 \begin{document}
 
+\noindent\scalebox{\EscalaArbol}{$\Sigma$:}\par
 \begin{center}
-\adjustbox{max width=\linewidth}{%
+\scalebox{\EscalaArbol}{%
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
 \UnaryInfC{$((\lnot (y = 0)) \land (r = x)) \land (d = 0) \vdash x = d * y + r$}
-\AxiomC{$(4)\quad\HoareTriple{x = d * y + r}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (\lnot (r \geq y))}$}
+\AxiomC{$\Lambda$}
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
 \UnaryInfC{$(x = d * y + r) \land (\lnot (r \geq y)) \vdash (x = d * y + r) \land (r < y)$}
 \RightLabel{\scriptsize $CONS$}
-\TrinaryInfC{$(5)\quad\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\TrinaryInfC{$\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
 \DisplayProof}
 \end{center}
 

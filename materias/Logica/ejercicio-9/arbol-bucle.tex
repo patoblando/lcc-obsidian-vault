@@ -2,31 +2,34 @@
 \documentclass[11pt,border=1cm,varwidth=40cm]{standalone}
 \usepackage{amsmath,amssymb}
 \usepackage{bussproofs}
-\usepackage{adjustbox}
+\usepackage{graphicx}
 \newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
+\providecommand{\EscalaArbol}{1}
 
 \begin{document}
 
+\noindent\scalebox{\EscalaArbol}{$\Lambda$:}\par
 \begin{center}
-\adjustbox{max width=\linewidth}{%
-\AxiomC{}\RightLabel{\scriptsize $Z3$}
-\UnaryInfC{$(x = d * y + r) \land (r \geq y) \vdash x = (d + 1) * y + (r - y)$}
-\AxiomC{}\RightLabel{\scriptsize $ASGN$}
-\UnaryInfC{$\HoareTriple{x = (d + 1) * y + (r - y)}{r := r - y}{x = (d + 1) * y + r}$}
-\RightLabel{\scriptsize $CONS*$}
-\BinaryInfC{$(3)\quad\HoareTriple{(x = d * y + r) \land (r \geq y)}{r := r - y}{x = (d + 1) * y + r}$}
-\DisplayProof}
-\end{center}
-
-\begin{center}
-\adjustbox{max width=\linewidth}{%
-\AxiomC{$(3)\quad\HoareTriple{(x = d * y + r) \land (r \geq y)}{r := r - y}{x = (d + 1) * y + r}$}
+\scalebox{\EscalaArbol}{%
+\AxiomC{$\Phi$}
 \AxiomC{}\RightLabel{\scriptsize $ASGN$}
 \UnaryInfC{$\HoareTriple{x = (d + 1) * y + r}{d := d + 1}{x = d * y + r}$}
 \RightLabel{\scriptsize $SEQ$}
 \BinaryInfC{$\HoareTriple{(x = d * y + r) \land (r \geq y)}{r := r - y ; d := d + 1}{x = d * y + r}$}
 \RightLabel{\scriptsize $LOOP$}
-\UnaryInfC{$(4)\quad\HoareTriple{x = d * y + r}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (\lnot (r \geq y))}$}
+\UnaryInfC{$\HoareTriple{x = d * y + r}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (\lnot (r \geq y))}$}
+\DisplayProof}
+\end{center}
+\vfill
+\noindent\scalebox{\EscalaArbol}{$\Phi$:}\par
+\begin{center}
+\scalebox{\EscalaArbol}{%
+\AxiomC{}\RightLabel{\scriptsize $Z3$}
+\UnaryInfC{$(x = d * y + r) \land (r \geq y) \vdash x = (d + 1) * y + (r - y)$}
+\AxiomC{}\RightLabel{\scriptsize $ASGN$}
+\UnaryInfC{$\HoareTriple{x = (d + 1) * y + (r - y)}{r := r - y}{x = (d + 1) * y + r}$}
+\RightLabel{\scriptsize $CONS*$}
+\BinaryInfC{$\HoareTriple{(x = d * y + r) \land (r \geq y)}{r := r - y}{x = (d + 1) * y + r}$}
 \DisplayProof}
 \end{center}
 

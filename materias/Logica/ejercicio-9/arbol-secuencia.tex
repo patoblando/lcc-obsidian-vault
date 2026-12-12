@@ -2,15 +2,16 @@
 \documentclass[11pt,border=1cm,varwidth=40cm]{standalone}
 \usepackage{amsmath,amssymb}
 \usepackage{bussproofs}
-\usepackage{adjustbox}
+\usepackage{graphicx}
 \newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
+\providecommand{\EscalaArbol}{1}
 
 \begin{document}
 
 \begin{center}
-\adjustbox{max width=\linewidth}{%
-\AxiomC{$(2)\quad\HoareTriple{\lnot (y = 0)}{r := x ; d := 0}{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}$}
-\AxiomC{$(5)\quad\HoareTriple{((\lnot (y = 0)) \land (r = x)) \land (d = 0)}{while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
+\scalebox{\EscalaArbol}{%
+\AxiomC{$\Pi$}
+\AxiomC{$\Sigma$}
 \RightLabel{\scriptsize $SEQ$}
 \BinaryInfC{$\HoareTriple{\lnot (y = 0)}{r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1)}{(x = d * y + r) \land (r < y)}$}
 \DisplayProof}

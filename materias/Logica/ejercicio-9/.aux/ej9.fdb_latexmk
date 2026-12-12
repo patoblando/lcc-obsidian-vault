@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797095264.78448 "ej9.tex" "ej9.pdf" "ej9" 1797095265.96083 0
-  ".aux/ej9.aux" 1797095265.75051 231 1dcc71ff626e2ffb6076c78146ad22de "pdflatex"
+["pdflatex"] 1797096827.53681 "ej9.tex" "ej9.pdf" "ej9" 1797096828.28509 0
+  ".aux/ej9.aux" 1797096828.13346 231 4387b96c2697a6cbb0c77effe3e87526 "pdflatex"
   "/etc/texmf/web2c/texmf.cnf" 1709147994.67667 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -100,11 +100,11 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796759142.18072 165012 f177baa1c39a3ebd62c3096a43521a0d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1796759172 6852738 ceba52f260e83e4bfc8dcf3249d637ee ""
-  "arbol-bucle.tex" 1797095262.96949 1317 6280e26e8192ced7af94450074805a15 ""
-  "arbol-cierre.tex" 1797095262.96949 918 4bb614c1b16d1b730dfed16b9a449fcf ""
-  "arbol-secuencia.tex" 1797095262.96949 778 3944f64c0395371ddada7e9951d9039c ""
-  "arbol.tex" 1797095262.96849 1338 94287d2dc2ab54cd2dede207f77a4ffd ""
-  "ej9.tex" 1797095262.96949 1681 4b62666120677a4b51cfc9b24baa8fb8 ""
+  "arbol-bucle.tex" 1797096827.38444 1333 36b477c9c4a34771fbead7df2672580d ""
+  "arbol-cierre.tex" 1797096827.38444 864 f72e882156586682a033c86b967558b4 ""
+  "arbol-secuencia.tex" 1797096827.38344 566 71ca3a1bbfc8f62d5b0afeea027e998c ""
+  "arbol.tex" 1797096827.38344 1590 ff1a301610a1236b494b779a54567e8d ""
+  "ej9.tex" 1797096827.38444 1647 baac54a643707f1d5d01efcf00d01c07 ""
   (generated)
   ".aux/ej9.aux"
   ".aux/ej9.log"
