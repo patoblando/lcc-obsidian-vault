@@ -5,7 +5,7 @@
 
 \begin{document}
 
-\begin{prooftree}
+\centering
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
 \UnaryInfC{$\lnot (y = 0) \vdash ((\lnot (y = 0)) \land (x = x)) \land (0 = 0) $}
 \RightLabel{\scriptsize $ASGN$}
@@ -36,6 +36,6 @@
 \TrinaryInfC{$\vdash \{((\lnot (y = 0)) \land (r = x)) \land (d = 0)\} \; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
 \RightLabel{\scriptsize $SEQ$}
 \BinaryInfC{$\vdash \{\lnot (y = 0)\} \; r := x ; d := 0 ; while (r \geq y) do (r := r - y ; d := d + 1) \; \{(x = d * y + r) \land (r < y)\}$}
-\end{prooftree}
+\DisplayProof
 
 \end{document}

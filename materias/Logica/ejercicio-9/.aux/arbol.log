@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.8)  8 DEC 2026 19:47
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.8)  12 DEC 2026 12:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -167,93 +167,12 @@ LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 6.
 LaTeX Font Info:    ... okay on input line 6.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 6.
 LaTeX Font Info:    ... okay on input line 6.
-
-
-./arbol.tex:8: LaTeX Error: Something's wrong--perhaps a missing \item.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.8 \begin{prooftree}
-                     
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-./arbol.tex:8: LaTeX Error: Something's wrong--perhaps a missing \item.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.8 \begin{prooftree}
-                     
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-./arbol.tex:8: LaTeX Error: Something's wrong--perhaps a missing \item.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.8 \begin{prooftree}
-                     
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-./arbol.tex:8: Missing \endgroup inserted.
-<inserted text> 
-                \endgroup 
-l.8 \begin{prooftree}
-                     
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-./arbol.tex:8: Missing \endgroup inserted.
-<inserted text> 
-                \endgroup 
-l.8 \begin{prooftree}
-                     
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-./arbol.tex:8: Missing \endgroup inserted.
-<inserted text> 
-                \endgroup 
-l.8 \begin{prooftree}
-                     
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
-./arbol.tex:8: Missing } inserted.
-<inserted text> 
-                }
-l.8 \begin{prooftree}
-                     
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
-
 \myBox1=\box61
 \myScoreStart1=\dimen166
 \myCenter1=\dimen167
 \myScoreEnd1=\dimen168
 LaTeX Font Info:    Trying to load font information for U+msa on input line 9.
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 9.
@@ -272,99 +191,27 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 \myScoreStart4=\dimen175
 \myCenter4=\dimen176
 \myScoreEnd4=\dimen177
+ [1
 
-Overfull \hbox (2167.56387pt too wide) in paragraph at lines 8--39
-[]  [] 
- []
-
-
-./arbol.tex:39: LaTeX Error: Something's wrong--perhaps a missing \item.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.39 \end{prooftree}
-                    
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-./arbol.tex:39: LaTeX Error: \begin{document} ended by \end{center}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.39 \end{prooftree}
-                    
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./arbol.tex:39: Extra \endgroup.
-<recently read> \endgroup 
-                          
-l.39 \end{prooftree}
-                    
-Things are pretty mixed up, but I think the worst is over.
-
-
-./arbol.tex:39: LaTeX Error: \begin{document} ended by \end{prooftree}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.39 \end{prooftree}
-                    
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./arbol.tex:39: Extra \endgroup.
-<recently read> \endgroup 
-                          
-l.39 \end{prooftree}
-                    
-Things are pretty mixed up, but I think the worst is over.
-
-./arbol.tex:41: Extra \endgroup.
-\color@endgroup ->\endgraf \endgroup 
-                                     
-l.41 \end{document}
-                   
-Things are pretty mixed up, but I think the worst is over.
-
-./arbol.tex:41: Too many }'s.
-\endsa@boxit ...dvarwidth \color@endgroup \egroup 
-                                                  
-l.41 \end{document}
-                   
-You've closed more groups than you opened.
-Such booboos are generally harmless, so keep going.
-
-[1
-
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] (.aux/arbol.aux)
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (.aux/arbol.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 2471 strings out of 476047
- 36898 string characters out of 5792075
- 1935975 words of memory out of 5000000
- 24491 multiletter control sequences out of 15000+600000
+ 2467 strings out of 476047
+ 36780 string characters out of 5792075
+ 1938975 words of memory out of 5000000
+ 24487 multiletter control sequences out of 15000+600000
  563362 words of font info for 57 fonts, out of 8000000 for 9000
  85 hyphenation exceptions out of 8191
- 57i,5n,71p,224b,123s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,5n,71p,224b,189s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on .aux/arbol.pdf (2 pages, 59022 bytes).
+Output written on .aux/arbol.pdf (1 page, 58889 bytes).
 PDF statistics:
- 41 PDF objects out of 1000 (max. 8388607)
- 24 compressed objects within 1 object stream
+ 38 PDF objects out of 1000 (max. 8388607)
+ 22 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 
