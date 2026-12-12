@@ -9,12 +9,12 @@
 \centering
 \AxiomC{}\RightLabel{\scriptsize $Z3$}
 \UnaryInfC{$\begin{gathered}(x = d * y + r) \land (r \geq y) \vdash\\x = (d + 1) * y + (r - y)\end{gathered}$}
-\RightLabel{\scriptsize $ASGN$}
-\AxiomC{$\HoareTriple{x = (d + 1) * y + (r - y)}{r := r - y}{x = (d + 1) * y + r}$}
+\AxiomC{}\RightLabel{\scriptsize $ASGN$}
+\UnaryInfC{$\HoareTriple{x = (d + 1) * y + (r - y)}{r := r - y}{x = (d + 1) * y + r}$}
 \RightLabel{\scriptsize $CONS*$}
 \BinaryInfC{$\HoareTriple{(x = d * y + r) \land (r \geq y)}{r := r - y}{x = (d + 1) * y + r}$}
-\RightLabel{\scriptsize $ASGN$}
-\AxiomC{$\HoareTriple{x = (d + 1) * y + r}{d := d + 1}{x = d * y + r}$}
+\AxiomC{}\RightLabel{\scriptsize $ASGN$}
+\UnaryInfC{$\HoareTriple{x = (d + 1) * y + r}{d := d + 1}{x = d * y + r}$}
 \RightLabel{\scriptsize $SEQ$}
 \BinaryInfC{$\HoareTriple{(x = d * y + r) \land (r \geq y)}{r := r - y ; d := d + 1}{x = d * y + r}$}
 \RightLabel{\scriptsize $LOOP$}
