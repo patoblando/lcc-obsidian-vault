@@ -9,7 +9,7 @@ noteId: 1787838990316
 $$
 p_{j}[\phi/p_{i}]   =\ 
     \begin{cases}
-        \psi &  \text{ si }i = j \\
+        \phi &  \text{ si }i = j \\
         p_{j} & \text{ si } i\neq j
     \end{cases} 
 $$
