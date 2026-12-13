@@ -1,3 +1,7 @@
+---
+noteId: 1797171252212
+---
+
 Como se calcula la norma de $\vec{x}=x_{1},\dots,x_{n}$?
 
 ---
