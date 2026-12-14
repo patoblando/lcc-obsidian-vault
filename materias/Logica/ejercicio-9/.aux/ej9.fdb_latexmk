@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797261114.65275 "ej9.tex" "ej9.pdf" "ej9" 1797261115.11593 0
-  ".aux/ej9.aux" 1797261115.05663 269 b6b94b051efd99282ee03803fa816093 "pdflatex"
+["pdflatex"] 1797268058.99114 "ej9.tex" "ej9.pdf" "ej9" 1797268059.45239 0
+  ".aux/ej9.aux" 1797268059.39653 269 b6b94b051efd99282ee03803fa816093 "pdflatex"
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1775415801 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/share/texmf-dist/fonts/tfm/jknappen/ec/tcrm1095.tfm" 1775415801 1536 02c06700a42be0f5a28664c7273f82e7 ""
   "/usr/share/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1775415801 1004 54797486969f23fa377b128694d548df ""
@@ -104,7 +104,7 @@
   "arbol-cierre.tex" 1797115547.41671 1006 91f5480b76ca97aef046ffe3c99d63f4 ""
   "arbol-secuencia.tex" 1797115547.41671 566 71ca3a1bbfc8f62d5b0afeea027e998c ""
   "arbol.tex" 1797115547.41771 1593 f88e6fff8050099419ca5188482f6cd4 ""
-  "ej9.tex" 1797261114.59964 1564 48c3d2a1c7535582e6559e9f8cef7f95 ""
+  "ej9.tex" 1797268058.1504 1568 ea48ca42cc78a4ceb3a5a1944aa44191 ""
   (generated)
   ".aux/ej9.aux"
   ".aux/ej9.log"
