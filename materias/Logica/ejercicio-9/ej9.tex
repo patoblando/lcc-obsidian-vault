@@ -8,6 +8,7 @@
 \usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{bussproofs}
 \usepackage{adjustbox}
+\usepackage{booktabs}
 \newcommand{\HoareTriple}[3]{\vdash \{#1\} \; #2 \; \{#3\}}
 
 \title{Ejercicio 9 - Práctica 7: Lógica de Hoare}
@@ -37,7 +38,18 @@ Notar que el programa está contando cuantas veces entra y en x, restando en cad
 ¿Cual es el invariante? Si x = 9 e y = 2:
 
 
-
+\begin{table}[h]
+    \centering
+    \label{tab:pro}
+    \begin{tabular}{lcr}
+        \toprule
+        \textbf{Model} & \textbf{Parameters} & \textbf{Accuracy} \\
+        \midrule
+        Baseline & 12M & 84.2\% \\
+        Proposed & 15M & 91.8\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}
 
 
 vauelta |r | d | d * y + r
