@@ -13,3 +13,8 @@
 
 (org.pwmt.zathura:57882): Gtk-WARNING **: 20:30:30.309: Theme directory 64/devices of theme Gruvbox has no size field
 
+
+(zathura:59296): Gtk-WARNING **: 20:37:18.945: Theme parsing error: gtk-dark.css:1048:16: 'border-spacing' is not a valid property name
+
+(org.pwmt.zathura:59296): Gtk-WARNING **: 20:37:19.161: Theme directory 64/devices of theme Gruvbox has no size field
+
