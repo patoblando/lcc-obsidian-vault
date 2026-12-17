@@ -9,6 +9,8 @@
 | Lema 4                     | ✅                     | ✅                               |
 | Lema 5                     | ✅                     | ✅                               |
 | Lema 6                     | ✅                     | ❌                               |
-| Lema 7                     | ✅                     | ❌                               |
+| Lema 7                     | ✅                     | ✅                               |
 | Corolario                  | ✅                     | ✅ (en `Corolario.md`)           |
 | **Teorema de completitud** | ✅                     | ❌                               |
+| Teorema de Correctitud     | ✅<br>                 | ❌                               |
+|                            |                       |                                 |
