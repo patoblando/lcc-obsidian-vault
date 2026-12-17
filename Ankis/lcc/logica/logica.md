@@ -11,6 +11,7 @@
 | Lema 6                     | ✅                     | ❌                               |
 | Lema 7                     | ✅                     | ✅                               |
 | Corolario                  | ✅                     | ✅ (en `Corolario.md`)           |
-| **Teorema de completitud** | ✅                     | ❌                               |
+| **Teorema de completitud** | ✅                     |                                 |
 | Teorema de Correctitud     | ✅<br>                 | ❌                               |
+|                            |                       |                                 |
 |                            |                       |                                 |
