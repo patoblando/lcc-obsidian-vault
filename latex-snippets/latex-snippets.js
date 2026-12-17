@@ -98,6 +98,11 @@ export default [
 	{trigger: "und", replacement: "\\underline{$0}$1", options: "mA"},
 	{trigger: "vec", replacement: "\\vec{$0}$1", options: "mA"},
 
+	{trigger: "uu", replacement: "\\cup", options: "mA"},
+	{trigger: "nn", replacement: "\\cap", options: "mA"},
+	{trigger: "bigu", replacement: "\\bigcup", options: "mA"},
+	{trigger: "bign", replacement: "\\bigcap", options: "mA"},
+
     // More auto letter subscript
     {trigger: /([A-Za-z])_(\d\d)/, replacement: "[[0]]_{[[1]]}", options: "rmA"},
 	{trigger: /\\hat{([A-Za-z])}(\d)/, replacement: "\\hat{[[0]]}_{[[1]]}", options: "rmA"},
