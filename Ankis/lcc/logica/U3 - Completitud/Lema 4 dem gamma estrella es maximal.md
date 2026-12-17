@@ -1,3 +1,7 @@
+---
+noteId: 1797538020893
+---
+
 ¿Cómo demuestro que el $\Gamma^*$ de la demostración del Lema 4 es maxima?
 
 ---

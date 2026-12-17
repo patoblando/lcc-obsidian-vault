@@ -1,3 +1,7 @@
+---
+noteId: 1797538020822
+---
+
 ¿Cómo demuestro que el $\Gamma^*$ es consistente?
 
 ---
