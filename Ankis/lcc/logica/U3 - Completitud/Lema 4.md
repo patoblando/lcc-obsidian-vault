@@ -6,5 +6,9 @@ noteId: 1789609240218
 
 ---
 
+Defino $\Gamma^*$ de la siguiente manera, sabiendo que $Prop$ es *numerable* y por lo tanto puedo asumir que tengo una lista de todas las proposiciones: $\phi_{1},\phi_{2},\dots$ 
 
+$$
+\Gamma^* = 
+$$
 
