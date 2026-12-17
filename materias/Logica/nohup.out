@@ -18,3 +18,7 @@
 
 (org.pwmt.zathura:59296): Gtk-WARNING **: 20:37:19.161: Theme directory 64/devices of theme Gruvbox has no size field
 
+
+** (org.pwmt.zathura:45412): CRITICAL **: 16:12:53.183: zathura_document_get_page: assertion 'index < document->number_of_pages' failed
+
+** (org.pwmt.zathura:45412): CRITICAL **: 16:13:01.920: zathura_document_get_page: assertion 'index < document->number_of_pages' failed
