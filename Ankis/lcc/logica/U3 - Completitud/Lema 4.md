@@ -15,12 +15,16 @@ Donde
 $$
 \begin{align}
 \Gamma_{0} & =\Gamma \\
-\vdots \\
 \Gamma_{n+1} & = 
     \begin{cases}
         \Gamma_{n}\cup \left\{ \phi_{n+1} \right\}  & \text{si }\Gamma_{n} \cup \left\{ \phi_{n+1} \right\} \text{ consistente}  \\
         \Gamma_{n} & \text{si no}
     \end{cases} \\
-\vdots \\ 
 \end{align}
 $$
+Los pasos para demostrar esto son:
+- Demostrar $Prop$ numerable
+- Definir $\Gamma^*$
+- Demostrar:
+    - Que todo $\Gamma_{i}$ es consistente
+    - Que 
