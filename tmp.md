@@ -1,0 +1,1 @@
+$\Gamma \vdash \phi \lor \psi$ Inconsistente. Entonces $\Gamma \vdash (\neg\phi\to \psi)\to \perp$
