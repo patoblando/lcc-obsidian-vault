@@ -1,0 +1,1 @@
+¿Cómo se define el producto escalar
