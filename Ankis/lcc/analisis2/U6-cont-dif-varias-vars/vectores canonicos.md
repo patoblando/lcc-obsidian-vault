@@ -1,0 +1,1 @@
+Sobre qué espacio vectorial definimos en el curso de análisis matemático ii el conjunto de los ~~n~~ vectores canónicos $\left\{  \right\}$
