@@ -89,6 +89,10 @@ export default [
 	{trigger: "\\\\(${GREEK}),\\.", replacement: "\\boldsymbol{\\[[0]]}", options: "rmA"},
 	{trigger: "\\\\(${GREEK})\\.,", replacement: "\\boldsymbol{\\[[0]]}", options: "rmA"},
 
+    
+    {trigger: "xbf", replacement: "\\mathbf{x}$0", options: "mA"},
+    {trigger: "ybf", replacement: "\\mathbf{y}$0", options: "mA"},
+
 	{trigger: "hat", replacement: "\\hat{$0}$1", options: "mA"},
     {trigger: "bar", replacement: "\\bar{$0}$1", options: "mA"},
 	{trigger: "dot", replacement: "\\dot{$0}$1", options: "mA", priority: -1},
