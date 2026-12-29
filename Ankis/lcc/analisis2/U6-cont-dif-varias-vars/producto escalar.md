@@ -1,3 +1,7 @@
+---
+noteId: 1798567803971
+---
+
 ¿Cómo se define el producto escalar en $\mathbb{R}^n$?
 
 ---
